@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-10-25",
+  "dataVersion": "2026-12-07",
   "kurse": [
     {
       "id": "kurs211",
@@ -941,8 +941,8 @@
       "id": "kurs213",
       "name": "Kurs 213",
       "typ": "schule",
-      "datum": "2026-10-26",
-      "schichtdauer": "09:08",
+      "datum": "2026-12-07",
+      "schichtdauer": "09:31",
       "gesamtkm": "168,269",
       "lines": [
         {
@@ -951,85 +951,85 @@
           "fahrtNr": "3710008",
           "start": "Karby, Am Ring",
           "end": "Eckernförde, Schulzentrum Süd",
-          "startTime": "06:37",
-          "endTime": "07:40",
+          "startTime": "06:41",
+          "endTime": "07:44",
           "stops": [
             {
-              "time": "06:37",
+              "time": "06:41",
               "name": "Karby, Am Ring"
             },
             {
-              "time": "06:38",
+              "time": "06:42",
               "name": "Dörphof, Karlberger Straße"
             },
             {
-              "time": "06:40",
+              "time": "06:44",
               "name": "Dörphof, Schuby"
             },
             {
-              "time": "06:42",
+              "time": "06:46",
               "name": "Dörphof, Grüntal"
             },
             {
-              "time": "06:44",
+              "time": "06:48",
               "name": "Vogelsang-Grünholz, Kummersholz"
             },
             {
-              "time": "06:52",
+              "time": "06:56",
               "name": "Vogelsang-Grünholz, ZOB",
               "letter": "A"
             },
             {
-              "time": "07:06",
+              "time": "07:10",
               "name": "Waabs, Abzweig nach Karlsminde"
             },
             {
-              "time": "07:07",
+              "time": "07:11",
               "name": "Waabs, Gast"
             },
             {
-              "time": "07:08",
+              "time": "07:12",
               "name": "Hohenstein, Gut"
             },
             {
-              "time": "07:10",
+              "time": "07:14",
               "name": "Hemmelmark, Gutsweg"
             },
             {
-              "time": "07:11",
+              "time": "07:15",
               "name": "Hemmelmark, Böhnrüher Weg"
             },
             {
-              "time": "07:13",
+              "time": "07:17",
               "name": "Eckernförde, Prinzenstraße"
             },
             {
-              "time": "07:14",
+              "time": "07:18",
               "name": "Eckernförde, Liliencronweg"
             },
             {
-              "time": "07:15",
+              "time": "07:19",
               "name": "Eckernförde, Feldweg"
             },
             {
-              "time": "07:18",
+              "time": "07:22",
               "name": "Eckernförde, Gaehtjestraße"
             },
             {
-              "time": "07:22",
+              "time": "07:26",
               "name": "Eckernförde, Rathaus"
             },
             {
-              "time": "07:28",
+              "time": "07:32",
               "name": "Eckernförde, Bahnhof/ZOB",
               "letter": "H"
             },
             {
-              "time": "07:35",
+              "time": "07:39",
               "name": "Eckernförde, Sprottenschule"
             },
             {
-              "time": "07:40",
+              "time": "07:44",
               "name": "Eckernförde, Schulzentrum Süd",
               "letter": "A"
             }
@@ -2308,9 +2308,8 @@
       "id": "kurs215",
       "name": "Kurs 215",
       "typ": "schule",
-      "datum": "2026-08-17",
-      "schichtdauer": "11:08",
-      "gesamtkm": "266,229",
+      "datum": "2026-12-07",
+      "schichtdauer": "11:28",
       "lines": [
         {
           "id": "q1",
@@ -2386,652 +2385,473 @@
           "linienNr": "710",
           "fahrtNr": "3710013",
           "start": "Eckernförde, Bahnhof/ZOB",
-          "end": "Waabs, Mühlenstraße",
-          "startTime": "08:02",
-          "endTime": "08:24",
+          "end": "Kappeln, ZOB",
+          "startTime": "08:00",
+          "endTime": "09:00",
           "stops": [
             {
-              "time": "08:02",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "725",
-                  "dest": "Brekendorf, Am Hang",
-                  "fp": 5
-                },
-                {
-                  "typ": "Z",
-                  "linie": "737",
-                  "dest": "Neudorf, B76",
-                  "fp": 5
-                }
-              ]
+              "time": "08:00",
+              "name": "Eckernförde, Bahnhof/ZOB"
             },
             {
-              "time": "08:03",
+              "time": "08:01",
               "name": "Eckernförde, Rathaus"
             },
             {
-              "time": "08:07",
+              "time": "08:05",
               "name": "Eckernförde, Gaehtjestraße"
             },
             {
-              "time": "08:09",
+              "time": "08:07",
               "name": "Eckernförde, Vogelsang"
             },
             {
-              "time": "08:10",
+              "time": "08:08",
               "name": "Eckernförde, Feldweg"
             },
             {
-              "time": "08:10",
+              "time": "08:08",
               "name": "Eckernförde, Liliencronweg"
             },
             {
-              "time": "08:11",
+              "time": "08:09",
               "name": "Eckernförde, Cäcilienstraße"
             },
             {
-              "time": "08:12",
+              "time": "08:10",
               "name": "Eckernförde, Prinzenstraße"
             },
             {
-              "time": "08:13",
+              "time": "08:11",
               "name": "Hemmelmark, Böhnrüher Weg"
             },
             {
-              "time": "08:14",
+              "time": "08:12",
               "name": "Hemmelmark, Gutsweg"
             },
             {
-              "time": "08:16",
+              "time": "08:14",
               "name": "Hohenstein, Gut"
             },
             {
-              "time": "08:17",
+              "time": "08:15",
               "name": "Waabs, Gast"
             },
             {
-              "time": "08:18",
+              "time": "08:16",
               "name": "Waabs, Abzweig nach Karlsminde"
             },
             {
-              "time": "08:19",
-              "name": "Waabs, Gut Ludwigsburg"
+              "time": "08:33",
+              "name": "Vogelsang-Grünholz, ZOB"
             },
             {
-              "time": "08:21",
-              "name": "Waabs, Kummerteich"
+              "time": "08:35",
+              "name": "Vogelsang-Grünholz, Kummersholz"
             },
             {
-              "time": "08:22",
-              "name": "Waabs, Abzweig nach Langholz"
+              "time": "08:37",
+              "name": "Dörphof, Grüntal"
             },
             {
-              "time": "08:24",
-              "name": "Waabs, Mühlenstraße"
+              "time": "08:38",
+              "name": "Dörphof, Schuby"
+            },
+            {
+              "time": "08:40",
+              "name": "Dörphof, Karlberger Straße"
+            },
+            {
+              "time": "08:44",
+              "name": "Karby, Am Ring"
+            },
+            {
+              "time": "08:46",
+              "name": "Karby, Südhang"
+            },
+            {
+              "time": "08:49",
+              "name": "Kopperby, Heidesiedlung"
+            },
+            {
+              "time": "08:50",
+              "name": "Kopperby, Uferweg"
+            },
+            {
+              "time": "08:51",
+              "name": "Kopperby, Boysenkoppel"
+            },
+            {
+              "time": "08:52",
+              "name": "Loitmark, Lüttfeld"
+            },
+            {
+              "time": "08:54",
+              "name": "Ellenberg, Jugendherberge"
+            },
+            {
+              "time": "08:56",
+              "name": "Kappeln, Hafen"
+            },
+            {
+              "time": "09:00",
+              "name": "Kappeln, ZOB"
             }
           ]
         },
         {
           "id": "q3",
           "linienNr": "710",
-          "fahrtNr": "3710208",
-          "start": "Waabs, Mühlenstraße",
+          "fahrtNr": "3710024",
+          "start": "Kappeln, ZOB",
           "end": "Eckernförde, Bahnhof/ZOB",
-          "startTime": "08:29",
-          "endTime": "08:57",
+          "startTime": "10:00",
+          "endTime": "11:00",
           "stops": [
             {
-              "time": "08:29",
-              "name": "Waabs, Mühlenstraße"
+              "time": "10:00",
+              "name": "Kappeln, ZOB"
             },
             {
-              "time": "08:31",
-              "name": "Waabs, Abzweig nach Langholz"
+              "time": "10:02",
+              "name": "Kappeln, Hafen"
             },
             {
-              "time": "08:32",
-              "name": "Waabs, Kummerteich"
+              "time": "10:03",
+              "name": "Ellenberg, Jugendherberge"
             },
             {
-              "time": "08:34",
-              "name": "Waabs, Gut Ludwigsburg"
+              "time": "10:04",
+              "name": "Loitmark, Lüttfeld"
             },
             {
-              "time": "08:35",
+              "time": "10:05",
+              "name": "Kopperby, Boysenkoppel"
+            },
+            {
+              "time": "10:07",
+              "name": "Kopperby, Uferweg"
+            },
+            {
+              "time": "10:08",
+              "name": "Kopperby, Heidesiedlung"
+            },
+            {
+              "time": "10:10",
+              "name": "Karby, Südhang"
+            },
+            {
+              "time": "10:13",
+              "name": "Karby, Am Ring"
+            },
+            {
+              "time": "10:14",
+              "name": "Dörphof, Karlberger Straße"
+            },
+            {
+              "time": "10:16",
+              "name": "Dörphof, Schuby"
+            },
+            {
+              "time": "10:18",
+              "name": "Dörphof, Grüntal"
+            },
+            {
+              "time": "10:20",
+              "name": "Vogelsang-Grünholz, Kummersholz"
+            },
+            {
+              "time": "10:24",
+              "name": "Vogelsang-Grünholz, ZOB"
+            },
+            {
+              "time": "10:38",
               "name": "Waabs, Abzweig nach Karlsminde"
             },
             {
-              "time": "08:36",
+              "time": "10:39",
               "name": "Waabs, Gast"
             },
             {
-              "time": "08:37",
+              "time": "10:40",
               "name": "Hohenstein, Gut"
             },
             {
-              "time": "08:39",
+              "time": "10:42",
               "name": "Hemmelmark, Gutsweg"
             },
             {
-              "time": "08:40",
+              "time": "10:43",
               "name": "Hemmelmark, Böhnrüher Weg"
             },
             {
-              "time": "08:42",
+              "time": "10:45",
               "name": "Eckernförde, Prinzenstraße"
             },
             {
-              "time": "08:43",
+              "time": "10:46",
               "name": "Eckernförde, Liliencronweg"
             },
             {
-              "time": "08:44",
+              "time": "10:47",
               "name": "Eckernförde, Feldweg"
             },
             {
-              "time": "08:47",
+              "time": "10:50",
               "name": "Eckernförde, Gaehtjestraße"
             },
             {
-              "time": "08:51",
+              "time": "10:54",
               "name": "Eckernförde, Rathaus"
             },
             {
-              "time": "08:57",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "J",
-              "hints": [
-                {
-                  "typ": "A",
-                  "linie": "721",
-                  "dest": "Missunde, Alter Schulweg",
-                  "fp": 5
-                },
-                {
-                  "typ": "A",
-                  "linie": "700",
-                  "dest": "Rendsburg, Stadttheater/ZOB",
-                  "fp": 5
-                },
-                {
-                  "typ": "A",
-                  "linie": "725",
-                  "dest": "Kropp, Schule/ZOB",
-                  "fp": 5
-                },
-                {
-                  "typ": "A",
-                  "linie": "736",
-                  "dest": "Neudorf, B76",
-                  "fp": 5
-                }
-              ]
+              "time": "11:00",
+              "name": "Eckernförde, Bahnhof/ZOB"
             }
           ]
         },
         {
           "id": "q4",
-          "linienNr": "710",
-          "fahrtNr": "3710015",
+          "linienNr": "711",
+          "fahrtNr": "3711013",
           "start": "Eckernförde, Bahnhof/ZOB",
-          "end": "Waabs, Mühlenstraße",
-          "startTime": "09:02",
-          "endTime": "09:24",
+          "end": "Damp, Ostseehotel",
+          "startTime": "11:19",
+          "endTime": "11:56",
           "stops": [
             {
-              "time": "09:02",
+              "time": "11:19",
               "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "725",
-                  "dest": "Kropp, Schule/ZOB",
-                  "fp": 5
-                }
-              ]
+              "letter": "A"
             },
             {
-              "time": "09:03",
+              "time": "11:20",
               "name": "Eckernförde, Rathaus"
             },
             {
-              "time": "09:07",
+              "time": "11:24",
               "name": "Eckernförde, Gaehtjestraße"
             },
             {
-              "time": "09:09",
-              "name": "Eckernförde, Vogelsang"
+              "time": "11:25",
+              "name": "Eckernförde, Mühlenberg"
             },
             {
-              "time": "09:10",
-              "name": "Eckernförde, Feldweg"
+              "time": "11:25",
+              "name": "Eckernförde, J.-H.-Fehrs-Weg"
             },
             {
-              "time": "09:10",
-              "name": "Eckernförde, Liliencronweg"
+              "time": "11:26",
+              "name": "Eckernförde, Gorch-Fock-Straße"
             },
             {
-              "time": "09:11",
-              "name": "Eckernförde, Cäcilienstraße"
+              "time": "11:26",
+              "name": "Eckernförde, Friedhof Schleswiger Straße"
             },
             {
-              "time": "09:12",
-              "name": "Eckernförde, Prinzenstraße"
+              "time": "11:27",
+              "name": "Eckernförde, Kreiskrankenhaus"
             },
             {
-              "time": "09:13",
-              "name": "Hemmelmark, Böhnrüher Weg"
+              "time": "11:31",
+              "name": "Barkelsby, Westerschauer Weg"
             },
             {
-              "time": "09:14",
-              "name": "Hemmelmark, Gutsweg"
+              "time": "11:32",
+              "name": "Barkelsby, Grundschule"
             },
             {
-              "time": "09:16",
-              "name": "Hohenstein, Gut"
+              "time": "11:33",
+              "name": "Barkelsby, Rommelsworth"
             },
             {
-              "time": "09:17",
-              "name": "Waabs, Gast"
+              "time": "11:36",
+              "name": "Loose"
             },
             {
-              "time": "09:18",
-              "name": "Waabs, Abzweig nach Karlsminde"
+              "time": "11:38",
+              "name": "Holzdorf, Moorbrücke"
             },
             {
-              "time": "09:19",
-              "name": "Waabs, Gut Ludwigsburg"
+              "time": "11:39",
+              "name": "Holzdorf, Dorfstraße"
             },
             {
-              "time": "09:21",
-              "name": "Waabs, Kummerteich"
+              "time": "11:40",
+              "name": "Söby, Neu-Seeholz"
             },
             {
-              "time": "09:22",
-              "name": "Waabs, Abzweig nach Langholz"
+              "time": "11:41",
+              "name": "Söby, Brücke"
             },
             {
-              "time": "09:24",
-              "name": "Waabs, Mühlenstraße"
+              "time": "11:42",
+              "name": "Kratt"
+            },
+            {
+              "time": "11:50",
+              "name": "Vogelsang-Grünholz, ZOB",
+              "letter": "B"
+            },
+            {
+              "time": "11:52",
+              "name": "Damp, Hegenholz"
+            },
+            {
+              "time": "11:54",
+              "name": "Damp, Werkhof"
+            },
+            {
+              "time": "11:56",
+              "name": "Damp, Ostseehotel"
             }
           ]
         },
         {
           "id": "q5",
-          "linienNr": "710",
-          "fahrtNr": "3710210",
-          "start": "Waabs, Mühlenstraße",
+          "linienNr": "711",
+          "fahrtNr": "3711016",
+          "start": "Damp, Ostseehotel",
           "end": "Eckernförde, Bahnhof/ZOB",
-          "startTime": "09:29",
-          "endTime": "09:57",
+          "startTime": "11:57",
+          "endTime": "12:43",
           "stops": [
             {
-              "time": "09:29",
-              "name": "Waabs, Mühlenstraße"
+              "time": "11:57",
+              "name": "Damp, Ostseehotel"
             },
             {
-              "time": "09:31",
-              "name": "Waabs, Abzweig nach Langholz"
-            },
-            {
-              "time": "09:32",
-              "name": "Waabs, Kummerteich"
-            },
-            {
-              "time": "09:34",
-              "name": "Waabs, Gut Ludwigsburg"
-            },
-            {
-              "time": "09:35",
-              "name": "Waabs, Abzweig nach Karlsminde"
-            },
-            {
-              "time": "09:36",
-              "name": "Waabs, Gast"
-            },
-            {
-              "time": "09:37",
-              "name": "Hohenstein, Gut"
-            },
-            {
-              "time": "09:39",
-              "name": "Hemmelmark, Gutsweg"
-            },
-            {
-              "time": "09:40",
-              "name": "Hemmelmark, Böhnrüher Weg"
-            },
-            {
-              "time": "09:42",
-              "name": "Eckernförde, Prinzenstraße"
-            },
-            {
-              "time": "09:43",
-              "name": "Eckernförde, Liliencronweg"
-            },
-            {
-              "time": "09:44",
-              "name": "Eckernförde, Feldweg"
-            },
-            {
-              "time": "09:47",
-              "name": "Eckernförde, Gaehtjestraße"
-            },
-            {
-              "time": "09:51",
-              "name": "Eckernförde, Rathaus"
-            },
-            {
-              "time": "09:57",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "J",
-              "hints": [
-                {
-                  "typ": "A",
-                  "linie": "700",
-                  "dest": "Rendsburg, Stadttheater/ZOB",
-                  "fp": 5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "q6",
-          "linienNr": "710",
-          "fahrtNr": "4710061",
-          "start": "Eckernförde, Bahnhof/ZOB",
-          "end": "Kappeln, ZOB",
-          "startTime": "10:49",
-          "endTime": "11:28",
-          "stops": [
-            {
-              "time": "10:49",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A"
-            },
-            {
-              "time": "10:50",
-              "name": "Eckernförde, Rathaus"
-            },
-            {
-              "time": "10:56",
-              "name": "Barkelsby, Schwansenstraße"
-            },
-            {
-              "time": "10:59",
-              "name": "Loose"
-            },
-            {
-              "time": "11:02",
-              "name": "Söby, Neu-Seeholz"
-            },
-            {
-              "time": "11:10",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "B"
-            },
-            {
-              "time": "11:23",
-              "name": "Kappeln, Hafen"
-            },
-            {
-              "time": "11:28",
-              "name": "Kappeln, ZOB",
-              "hints": [
-                {
-                  "typ": "A",
-                  "linie": "800",
-                  "dest": "Flensburg, Bahnhof",
-                  "fp": 5
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "id": "q7",
-          "linienNr": "710",
-          "fahrtNr": "4710062",
-          "start": "Kappeln, ZOB",
-          "end": "Eckernförde, Bahnhof/ZOB",
-          "startTime": "11:32",
-          "endTime": "12:12",
-          "stops": [
-            {
-              "time": "11:32",
-              "name": "Kappeln, ZOB"
-            },
-            {
-              "time": "11:34",
-              "name": "Kappeln, Hafen"
-            },
-            {
-              "time": "11:47",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "A",
-              "hints": [
-                {
-                  "typ": "A",
-                  "linie": "711",
-                  "dest": "Damp, Ostseehotel",
-                  "fp": 5
-                }
-              ]
-            },
-            {
-              "time": "11:55",
-              "name": "Söby, Neu-Seeholz"
-            },
-            {
-              "time": "11:59",
-              "name": "Loose"
+              "time": "12:00",
+              "name": "Damp, Ostseeklinik"
             },
             {
               "time": "12:02",
+              "name": "Damp, Werkhof"
+            },
+            {
+              "time": "12:04",
+              "name": "Damp, Hegenholz"
+            },
+            {
+              "time": "12:10",
+              "name": "Vogelsang-Grünholz, ZOB",
+              "letter": "A"
+            },
+            {
+              "time": "12:13",
+              "name": "Kratt"
+            },
+            {
+              "time": "12:14",
+              "name": "Söby, Brücke"
+            },
+            {
+              "time": "12:15",
+              "name": "Söby, Neu-Seeholz"
+            },
+            {
+              "time": "12:16",
+              "name": "Holzdorf, Dorfstraße"
+            },
+            {
+              "time": "12:17",
+              "name": "Holzdorf, Moorbrücke"
+            },
+            {
+              "time": "12:19",
+              "name": "Loose"
+            },
+            {
+              "time": "12:22",
               "name": "Barkelsby, Schwansenstraße"
             },
             {
-              "time": "12:08",
+              "time": "12:23",
+              "name": "Barkelsby, Rommelsworth"
+            },
+            {
+              "time": "12:24",
+              "name": "Barkelsby, Grundschule"
+            },
+            {
+              "time": "12:25",
+              "name": "Barkelsby, Westerschauer Weg"
+            },
+            {
+              "time": "12:29",
+              "name": "Eckernförde, Kreiskrankenhaus"
+            },
+            {
+              "time": "12:30",
+              "name": "Eckernförde, Friedhof Schleswiger Straße"
+            },
+            {
+              "time": "12:31",
+              "name": "Eckernförde, Gorch-Fock-Straße"
+            },
+            {
+              "time": "12:31",
+              "name": "Eckernförde, J.-H.-Fehrs-Weg"
+            },
+            {
+              "time": "12:32",
+              "name": "Eckernförde, Mühlenberg"
+            },
+            {
+              "time": "12:33",
+              "name": "Eckernförde, Gaehtjestraße"
+            },
+            {
+              "time": "12:37",
               "name": "Eckernförde, Rathaus"
             },
             {
-              "time": "12:12",
+              "time": "12:43",
               "name": "Eckernförde, Bahnhof/ZOB",
               "letter": "J"
             }
           ]
         },
         {
-          "id": "q8",
-          "linienNr": "710",
-          "fahrtNr": "3710023",
+          "id": "q6",
+          "linienNr": "715",
+          "fahrtNr": "3715016",
           "start": "Eckernförde, Schulzentrum Süd",
-          "end": "Waabs, Mühlenstraße",
-          "startTime": "12:45",
-          "endTime": "13:24",
+          "end": "Bohnert, Ortsmitte",
+          "startTime": "13:14",
+          "endTime": "13:40",
           "stops": [
-            {
-              "time": "12:45",
-              "name": "Eckernförde, Schulzentrum Süd",
-              "letter": "A"
-            },
-            {
-              "time": "12:50",
-              "name": "Eckernförde, Sprottenschule"
-            },
-            {
-              "time": "12:57",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "725",
-                  "dest": "Kropp, Schule/ZOB",
-                  "fp": 5
-                }
-              ]
-            },
-            {
-              "time": "13:03",
-              "name": "Eckernförde, Rathaus"
-            },
-            {
-              "time": "13:07",
-              "name": "Eckernförde, Gaehtjestraße"
-            },
-            {
-              "time": "13:09",
-              "name": "Eckernförde, Vogelsang"
-            },
-            {
-              "time": "13:10",
-              "name": "Eckernförde, Feldweg"
-            },
-            {
-              "time": "13:10",
-              "name": "Eckernförde, Liliencronweg"
-            },
-            {
-              "time": "13:11",
-              "name": "Eckernförde, Cäcilienstraße"
-            },
-            {
-              "time": "13:12",
-              "name": "Eckernförde, Prinzenstraße"
-            },
-            {
-              "time": "13:13",
-              "name": "Hemmelmark, Böhnrüher Weg"
-            },
             {
               "time": "13:14",
-              "name": "Hemmelmark, Gutsweg"
-            },
-            {
-              "time": "13:16",
-              "name": "Hohenstein, Gut"
-            },
-            {
-              "time": "13:17",
-              "name": "Waabs, Gast"
-            },
-            {
-              "time": "13:18",
-              "name": "Waabs, Abzweig nach Karlsminde"
-            },
-            {
-              "time": "13:19",
-              "name": "Waabs, Gut Ludwigsburg"
-            },
-            {
-              "time": "13:21",
-              "name": "Waabs, Kummerteich"
-            },
-            {
-              "time": "13:22",
-              "name": "Waabs, Abzweig nach Langholz"
-            },
-            {
-              "time": "13:24",
-              "name": "Waabs, Mühlenstraße"
-            }
-          ]
-        },
-        {
-          "id": "q9",
-          "linienNr": "710",
-          "fahrtNr": "3710218",
-          "start": "Waabs, Mühlenstraße",
-          "end": "Eckernförde, Bahnhof/ZOB",
-          "startTime": "13:29",
-          "endTime": "13:57",
-          "stops": [
-            {
-              "time": "13:29",
-              "name": "Waabs, Mühlenstraße"
-            },
-            {
-              "time": "13:31",
-              "name": "Waabs, Abzweig nach Langholz"
-            },
-            {
-              "time": "13:32",
-              "name": "Waabs, Kummerteich"
-            },
-            {
-              "time": "13:34",
-              "name": "Waabs, Gut Ludwigsburg"
-            },
-            {
-              "time": "13:35",
-              "name": "Waabs, Abzweig nach Karlsminde"
-            },
-            {
-              "time": "13:36",
-              "name": "Waabs, Gast"
-            },
-            {
-              "time": "13:37",
-              "name": "Hohenstein, Gut"
-            },
-            {
-              "time": "13:39",
-              "name": "Hemmelmark, Gutsweg"
+              "name": "Eckernförde, Schulzentrum Süd"
             },
             {
               "time": "13:40",
-              "name": "Hemmelmark, Böhnrüher Weg"
-            },
-            {
-              "time": "13:42",
-              "name": "Eckernförde, Prinzenstraße"
-            },
-            {
-              "time": "13:43",
-              "name": "Eckernförde, Liliencronweg"
-            },
-            {
-              "time": "13:44",
-              "name": "Eckernförde, Feldweg"
-            },
-            {
-              "time": "13:47",
-              "name": "Eckernförde, Gaehtjestraße"
-            },
-            {
-              "time": "13:51",
-              "name": "Eckernförde, Rathaus"
-            },
-            {
-              "time": "13:57",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "J",
-              "hints": [
-                {
-                  "typ": "A",
-                  "linie": "700",
-                  "dest": "Rendsburg, Stadttheater/ZOB",
-                  "fp": 5
-                },
-                {
-                  "typ": "A",
-                  "linie": "746",
-                  "dest": "Surendorf, Ortsmitte",
-                  "fp": 5
-                }
-              ]
+              "name": "Bohnert, Ortsmitte"
             }
           ]
         },
         {
-          "id": "q10",
+          "id": "q7",
+          "linienNr": "711",
+          "fahrtNr": "3711020",
+          "start": "Bohnert, Ortsmitte",
+          "end": "Eckernförde, Schulzentrum Süd",
+          "startTime": "13:42",
+          "endTime": "14:09",
+          "stops": [
+            {
+              "time": "13:42",
+              "name": "Bohnert, Ortsmitte"
+            },
+            {
+              "time": "14:09",
+              "name": "Eckernförde, Schulzentrum Süd"
+            }
+          ]
+        },
+        {
+          "id": "q8",
           "linienNr": "715",
           "fahrtNr": "3715022",
           "start": "Eckernförde, Gaehtjestraße",
@@ -3101,7 +2921,7 @@
           ]
         },
         {
-          "id": "q11",
+          "id": "q9",
           "linienNr": "711",
           "fahrtNr": "3711023",
           "start": "Eckernförde, Bahnhof/ZOB",
@@ -3206,7 +3026,7 @@
           ]
         },
         {
-          "id": "q12",
+          "id": "q10",
           "linienNr": "711",
           "fahrtNr": "3711026",
           "start": "Damp, Ostseehotel",
@@ -3316,12 +3136,12 @@
       "id": "kurs216",
       "name": "Kurs 216",
       "typ": "schule",
-      "datum": "2026-08-17",
-      "schichtdauer": "11:02",
+      "datum": "2026-12-07",
+      "schichtdauer": "11:22",
       "gesamtkm": "285,104",
       "lines": [
         {
-          "id": "t1",
+          "id": "r1",
           "linienNr": "737",
           "fahrtNr": "3737009",
           "start": "Eckernförde, Bahnhof/ZOB",
@@ -3436,7 +3256,7 @@
           ]
         },
         {
-          "id": "t2",
+          "id": "r2",
           "linienNr": "737",
           "fahrtNr": "3737016",
           "start": "Gettorf, Schulzentrum",
@@ -3582,373 +3402,237 @@
           ]
         },
         {
-          "id": "t3",
+          "id": "r3",
           "linienNr": "710",
           "fahrtNr": "3710031",
           "start": "Eckernförde, Bahnhof/ZOB",
-          "end": "Waabs, Mühlenstraße",
-          "startTime": "15:02",
-          "endTime": "15:24",
+          "end": "Kappeln, ZOB",
+          "startTime": "15:00",
+          "endTime": "16:00",
           "stops": [
             {
-              "time": "15:02",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "725",
-                  "dest": "Kropp, Schule/ZOB",
-                  "fp": 5
-                }
-              ]
+              "time": "15:00",
+              "name": "Eckernförde, Bahnhof/ZOB"
             },
             {
-              "time": "15:03",
+              "time": "15:01",
               "name": "Eckernförde, Rathaus"
+            },
+            {
+              "time": "15:05",
+              "name": "Eckernförde, Gaehtjestraße"
             },
             {
               "time": "15:07",
-              "name": "Eckernförde, Gaehtjestraße"
+              "name": "Eckernförde, Vogelsang"
+            },
+            {
+              "time": "15:08",
+              "name": "Eckernförde, Feldweg"
+            },
+            {
+              "time": "15:08",
+              "name": "Eckernförde, Liliencronweg"
             },
             {
               "time": "15:09",
-              "name": "Eckernförde, Vogelsang"
+              "name": "Eckernförde, Cäcilienstraße"
             },
             {
               "time": "15:10",
-              "name": "Eckernförde, Feldweg"
-            },
-            {
-              "time": "15:10",
-              "name": "Eckernförde, Liliencronweg"
+              "name": "Eckernförde, Prinzenstraße"
             },
             {
               "time": "15:11",
-              "name": "Eckernförde, Cäcilienstraße"
+              "name": "Hemmelmark, Böhnrüher Weg"
             },
             {
               "time": "15:12",
-              "name": "Eckernförde, Prinzenstraße"
-            },
-            {
-              "time": "15:13",
-              "name": "Hemmelmark, Böhnrüher Weg"
+              "name": "Hemmelmark, Gutsweg"
             },
             {
               "time": "15:14",
-              "name": "Hemmelmark, Gutsweg"
+              "name": "Hohenstein, Gut"
+            },
+            {
+              "time": "15:15",
+              "name": "Waabs, Gast"
             },
             {
               "time": "15:16",
-              "name": "Hohenstein, Gut"
-            },
-            {
-              "time": "15:17",
-              "name": "Waabs, Gast"
-            },
-            {
-              "time": "15:18",
               "name": "Waabs, Abzweig nach Karlsminde"
             },
             {
-              "time": "15:19",
-              "name": "Waabs, Gut Ludwigsburg"
-            },
-            {
-              "time": "15:21",
-              "name": "Waabs, Kummerteich"
-            },
-            {
-              "time": "15:22",
-              "name": "Waabs, Abzweig nach Langholz"
-            },
-            {
-              "time": "15:24",
-              "name": "Waabs, Mühlenstraße"
-            }
-          ]
-        },
-        {
-          "id": "t4",
-          "linienNr": "710",
-          "fahrtNr": "3710222",
-          "start": "Waabs, Mühlenstraße",
-          "end": "Eckernförde, Bahnhof/ZOB",
-          "startTime": "15:29",
-          "endTime": "15:57",
-          "stops": [
-            {
-              "time": "15:29",
-              "name": "Waabs, Mühlenstraße"
-            },
-            {
-              "time": "15:31",
-              "name": "Waabs, Abzweig nach Langholz"
-            },
-            {
-              "time": "15:32",
-              "name": "Waabs, Kummerteich"
-            },
-            {
-              "time": "15:34",
-              "name": "Waabs, Gut Ludwigsburg"
+              "time": "15:33",
+              "name": "Vogelsang-Grünholz, ZOB"
             },
             {
               "time": "15:35",
-              "name": "Waabs, Abzweig nach Karlsminde"
-            },
-            {
-              "time": "15:36",
-              "name": "Waabs, Gast"
+              "name": "Vogelsang-Grünholz, Kummersholz"
             },
             {
               "time": "15:37",
-              "name": "Hohenstein, Gut"
+              "name": "Dörphof, Grüntal"
             },
             {
-              "time": "15:39",
-              "name": "Hemmelmark, Gutsweg"
+              "time": "15:38",
+              "name": "Dörphof, Schuby"
             },
             {
               "time": "15:40",
-              "name": "Hemmelmark, Böhnrüher Weg"
-            },
-            {
-              "time": "15:42",
-              "name": "Eckernförde, Prinzenstraße"
-            },
-            {
-              "time": "15:43",
-              "name": "Eckernförde, Liliencronweg"
+              "name": "Dörphof, Karlberger Straße"
             },
             {
               "time": "15:44",
-              "name": "Eckernförde, Feldweg"
+              "name": "Karby, Am Ring"
             },
             {
-              "time": "15:47",
-              "name": "Eckernförde, Gaehtjestraße"
+              "time": "15:46",
+              "name": "Karby, Südhang"
+            },
+            {
+              "time": "15:49",
+              "name": "Kopperby, Heidesiedlung"
+            },
+            {
+              "time": "15:50",
+              "name": "Kopperby, Uferweg"
             },
             {
               "time": "15:51",
-              "name": "Eckernförde, Rathaus"
+              "name": "Kopperby, Boysenkoppel"
             },
             {
-              "time": "15:57",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "J",
-              "hints": [
-                {
-                  "typ": "A",
-                  "linie": "700",
-                  "dest": "Rendsburg, Stadttheater/ZOB",
-                  "fp": 5
-                },
-                {
-                  "typ": "A",
-                  "linie": "737",
-                  "dest": "Neudorf, B76",
-                  "fp": 5
-                },
-                {
-                  "typ": "A",
-                  "linie": "746",
-                  "dest": "Surendorf, Ortsmitte",
-                  "fp": 5
-                }
-              ]
+              "time": "15:52",
+              "name": "Loitmark, Lüttfeld"
+            },
+            {
+              "time": "15:54",
+              "name": "Ellenberg, Jugendherberge"
+            },
+            {
+              "time": "15:56",
+              "name": "Kappeln, Hafen"
+            },
+            {
+              "time": "16:00",
+              "name": "Kappeln, ZOB"
             }
           ]
         },
         {
-          "id": "t5",
+          "id": "r4",
           "linienNr": "710",
-          "fahrtNr": "3710037",
-          "start": "Eckernförde, Bahnhof/ZOB",
-          "end": "Waabs, Mühlenstraße",
-          "startTime": "16:02",
-          "endTime": "16:24",
+          "fahrtNr": "3710038",
+          "start": "Kappeln, ZOB",
+          "end": "Eckernförde, Bahnhof/ZOB",
+          "startTime": "16:00",
+          "endTime": "17:00",
           "stops": [
             {
+              "time": "16:00",
+              "name": "Kappeln, ZOB"
+            },
+            {
               "time": "16:02",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "737",
-                  "dest": "Neudorf, B76",
-                  "fp": 5
-                }
-              ]
+              "name": "Kappeln, Hafen"
             },
             {
               "time": "16:03",
-              "name": "Eckernförde, Rathaus"
+              "name": "Ellenberg, Jugendherberge"
+            },
+            {
+              "time": "16:04",
+              "name": "Loitmark, Lüttfeld"
+            },
+            {
+              "time": "16:05",
+              "name": "Kopperby, Boysenkoppel"
             },
             {
               "time": "16:07",
-              "name": "Eckernförde, Gaehtjestraße"
+              "name": "Kopperby, Uferweg"
             },
             {
-              "time": "16:09",
-              "name": "Eckernförde, Vogelsang"
-            },
-            {
-              "time": "16:10",
-              "name": "Eckernförde, Feldweg"
+              "time": "16:08",
+              "name": "Kopperby, Heidesiedlung"
             },
             {
               "time": "16:10",
-              "name": "Eckernförde, Liliencronweg"
-            },
-            {
-              "time": "16:11",
-              "name": "Eckernförde, Cäcilienstraße"
-            },
-            {
-              "time": "16:12",
-              "name": "Eckernförde, Prinzenstraße"
+              "name": "Karby, Südhang"
             },
             {
               "time": "16:13",
-              "name": "Hemmelmark, Böhnrüher Weg"
+              "name": "Karby, Am Ring"
             },
             {
               "time": "16:14",
-              "name": "Hemmelmark, Gutsweg"
+              "name": "Dörphof, Karlberger Straße"
             },
             {
               "time": "16:16",
-              "name": "Hohenstein, Gut"
-            },
-            {
-              "time": "16:17",
-              "name": "Waabs, Gast"
+              "name": "Dörphof, Schuby"
             },
             {
               "time": "16:18",
-              "name": "Waabs, Abzweig nach Karlsminde"
+              "name": "Dörphof, Grüntal"
             },
             {
-              "time": "16:19",
-              "name": "Waabs, Gut Ludwigsburg"
-            },
-            {
-              "time": "16:21",
-              "name": "Waabs, Kummerteich"
-            },
-            {
-              "time": "16:22",
-              "name": "Waabs, Abzweig nach Langholz"
+              "time": "16:20",
+              "name": "Vogelsang-Grünholz, Kummersholz"
             },
             {
               "time": "16:24",
-              "name": "Waabs, Mühlenstraße"
-            }
-          ]
-        },
-        {
-          "id": "t6",
-          "linienNr": "710",
-          "fahrtNr": "3710224",
-          "start": "Waabs, Mühlenstraße",
-          "end": "Eckernförde, Bahnhof/ZOB",
-          "startTime": "16:29",
-          "endTime": "16:57",
-          "stops": [
-            {
-              "time": "16:29",
-              "name": "Waabs, Mühlenstraße"
+              "name": "Vogelsang-Grünholz, ZOB"
             },
             {
-              "time": "16:31",
-              "name": "Waabs, Abzweig nach Langholz"
-            },
-            {
-              "time": "16:32",
-              "name": "Waabs, Kummerteich"
-            },
-            {
-              "time": "16:34",
-              "name": "Waabs, Gut Ludwigsburg"
-            },
-            {
-              "time": "16:35",
+              "time": "16:38",
               "name": "Waabs, Abzweig nach Karlsminde"
             },
             {
-              "time": "16:36",
+              "time": "16:39",
               "name": "Waabs, Gast"
             },
             {
-              "time": "16:37",
+              "time": "16:40",
               "name": "Hohenstein, Gut"
             },
             {
-              "time": "16:39",
+              "time": "16:42",
               "name": "Hemmelmark, Gutsweg"
             },
             {
-              "time": "16:40",
+              "time": "16:43",
               "name": "Hemmelmark, Böhnrüher Weg"
             },
             {
-              "time": "16:42",
+              "time": "16:45",
               "name": "Eckernförde, Prinzenstraße"
             },
             {
-              "time": "16:43",
+              "time": "16:46",
               "name": "Eckernförde, Liliencronweg"
             },
             {
-              "time": "16:44",
+              "time": "16:47",
               "name": "Eckernförde, Feldweg"
             },
             {
-              "time": "16:47",
+              "time": "16:50",
               "name": "Eckernförde, Gaehtjestraße"
             },
             {
-              "time": "16:51",
+              "time": "16:54",
               "name": "Eckernförde, Rathaus"
             },
             {
-              "time": "16:57",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "J",
-              "hints": [
-                {
-                  "typ": "A",
-                  "linie": "721",
-                  "dest": "Missunde, Alter Schulweg",
-                  "fp": 5
-                },
-                {
-                  "typ": "A",
-                  "linie": "700",
-                  "dest": "Rendsburg, Stadttheater/ZOB",
-                  "fp": 5
-                },
-                {
-                  "typ": "A",
-                  "linie": "725",
-                  "dest": "Kropp, Schule/ZOB",
-                  "fp": 5
-                },
-                {
-                  "typ": "A",
-                  "linie": "736",
-                  "dest": "Neudorf, B76",
-                  "fp": 5
-                }
-              ]
+              "time": "17:00",
+              "name": "Eckernförde, Bahnhof/ZOB"
             }
           ]
         },
         {
-          "id": "t7",
+          "id": "r5",
           "linienNr": "737",
           "fahrtNr": "3737023",
           "start": "Eckernförde, Bahnhof/ZOB",
@@ -4084,7 +3768,7 @@
           ]
         },
         {
-          "id": "t8",
+          "id": "r6",
           "linienNr": "736",
           "fahrtNr": "3736011",
           "start": "Neudorf, B76",
@@ -4128,7 +3812,7 @@
           ]
         },
         {
-          "id": "t9",
+          "id": "r7",
           "linienNr": "725",
           "fahrtNr": "3725024",
           "start": "Eckernförde, Bahnhof/ZOB",
@@ -4271,7 +3955,7 @@
           ]
         },
         {
-          "id": "t10",
+          "id": "r8",
           "linienNr": "725",
           "fahrtNr": "3725027",
           "start": "Kropp, Schule/ZOB",
@@ -4428,7 +4112,7 @@
           ]
         },
         {
-          "id": "t11",
+          "id": "r9",
           "linienNr": "700",
           "fahrtNr": "3700043",
           "start": "Eckernförde, Bahnhof/ZOB",
@@ -4570,7 +4254,7 @@
           ]
         },
         {
-          "id": "t12",
+          "id": "r10",
           "linienNr": "700",
           "fahrtNr": "3700046",
           "start": "Rendsburg, Bahnhofstraße/ZOB",
@@ -4702,12 +4386,12 @@
       "id": "kurs217",
       "name": "Kurs 217",
       "typ": "schule",
-      "datum": "2026-08-17",
-      "schichtdauer": "10:37",
+      "datum": "2026-12-07",
+      "schichtdauer": "10:57",
       "gesamtkm": "281,158",
       "lines": [
         {
-          "id": "u1",
+          "id": "s1",
           "linienNr": "715",
           "fahrtNr": "3715018",
           "start": "Eckernförde, Gaehtjestraße",
@@ -4777,7 +4461,7 @@
           ]
         },
         {
-          "id": "u2",
+          "id": "s2",
           "linienNr": "711",
           "fahrtNr": "3711021",
           "start": "Eckernförde, Schulzentrum Süd",
@@ -4895,7 +4579,7 @@
           ]
         },
         {
-          "id": "u3",
+          "id": "s3",
           "linienNr": "711",
           "fahrtNr": "3711024",
           "start": "Damp, Ostseehotel",
@@ -5000,379 +4684,237 @@
           ]
         },
         {
-          "id": "u4",
+          "id": "s4",
           "linienNr": "710",
           "fahrtNr": "3710039",
           "start": "Eckernförde, Bahnhof/ZOB",
-          "end": "Waabs, Mühlenstraße",
-          "startTime": "17:02",
-          "endTime": "17:24",
+          "end": "Kappeln, ZOB",
+          "startTime": "17:00",
+          "endTime": "18:00",
           "stops": [
             {
-              "time": "17:02",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "737",
-                  "dest": "Gettorf, Grundschule",
-                  "fp": 5
-                },
-                {
-                  "typ": "Z",
-                  "linie": "725",
-                  "dest": "Kropp, Schule/ZOB",
-                  "fp": 5
-                }
-              ]
+              "time": "17:00",
+              "name": "Eckernförde, Bahnhof/ZOB"
             },
             {
-              "time": "17:03",
+              "time": "17:01",
               "name": "Eckernförde, Rathaus"
+            },
+            {
+              "time": "17:05",
+              "name": "Eckernförde, Gaehtjestraße"
             },
             {
               "time": "17:07",
-              "name": "Eckernförde, Gaehtjestraße"
+              "name": "Eckernförde, Vogelsang"
+            },
+            {
+              "time": "17:08",
+              "name": "Eckernförde, Feldweg"
+            },
+            {
+              "time": "17:08",
+              "name": "Eckernförde, Liliencronweg"
             },
             {
               "time": "17:09",
-              "name": "Eckernförde, Vogelsang"
+              "name": "Eckernförde, Cäcilienstraße"
             },
             {
               "time": "17:10",
-              "name": "Eckernförde, Feldweg"
-            },
-            {
-              "time": "17:10",
-              "name": "Eckernförde, Liliencronweg"
+              "name": "Eckernförde, Prinzenstraße"
             },
             {
               "time": "17:11",
-              "name": "Eckernförde, Cäcilienstraße"
+              "name": "Hemmelmark, Böhnrüher Weg"
             },
             {
               "time": "17:12",
-              "name": "Eckernförde, Prinzenstraße"
-            },
-            {
-              "time": "17:13",
-              "name": "Hemmelmark, Böhnrüher Weg"
+              "name": "Hemmelmark, Gutsweg"
             },
             {
               "time": "17:14",
-              "name": "Hemmelmark, Gutsweg"
+              "name": "Hohenstein, Gut"
+            },
+            {
+              "time": "17:15",
+              "name": "Waabs, Gast"
             },
             {
               "time": "17:16",
-              "name": "Hohenstein, Gut"
-            },
-            {
-              "time": "17:17",
-              "name": "Waabs, Gast"
-            },
-            {
-              "time": "17:18",
               "name": "Waabs, Abzweig nach Karlsminde"
             },
             {
-              "time": "17:19",
-              "name": "Waabs, Gut Ludwigsburg"
-            },
-            {
-              "time": "17:21",
-              "name": "Waabs, Kummerteich"
-            },
-            {
-              "time": "17:22",
-              "name": "Waabs, Abzweig nach Langholz"
-            },
-            {
-              "time": "17:24",
-              "name": "Waabs, Mühlenstraße"
-            }
-          ]
-        },
-        {
-          "id": "u5",
-          "linienNr": "710",
-          "fahrtNr": "3710226",
-          "start": "Waabs, Mühlenstraße",
-          "end": "Eckernförde, Bahnhof/ZOB",
-          "startTime": "17:29",
-          "endTime": "17:57",
-          "stops": [
-            {
-              "time": "17:29",
-              "name": "Waabs, Mühlenstraße"
-            },
-            {
-              "time": "17:31",
-              "name": "Waabs, Abzweig nach Langholz"
-            },
-            {
-              "time": "17:32",
-              "name": "Waabs, Kummerteich"
-            },
-            {
-              "time": "17:34",
-              "name": "Waabs, Gut Ludwigsburg"
+              "time": "17:33",
+              "name": "Vogelsang-Grünholz, ZOB"
             },
             {
               "time": "17:35",
-              "name": "Waabs, Abzweig nach Karlsminde"
-            },
-            {
-              "time": "17:36",
-              "name": "Waabs, Gast"
+              "name": "Vogelsang-Grünholz, Kummersholz"
             },
             {
               "time": "17:37",
-              "name": "Hohenstein, Gut"
+              "name": "Dörphof, Grüntal"
             },
             {
-              "time": "17:39",
-              "name": "Hemmelmark, Gutsweg"
+              "time": "17:38",
+              "name": "Dörphof, Schuby"
             },
             {
               "time": "17:40",
-              "name": "Hemmelmark, Böhnrüher Weg"
-            },
-            {
-              "time": "17:42",
-              "name": "Eckernförde, Prinzenstraße"
-            },
-            {
-              "time": "17:43",
-              "name": "Eckernförde, Liliencronweg"
+              "name": "Dörphof, Karlberger Straße"
             },
             {
               "time": "17:44",
-              "name": "Eckernförde, Feldweg"
+              "name": "Karby, Am Ring"
             },
             {
-              "time": "17:47",
-              "name": "Eckernförde, Gaehtjestraße"
+              "time": "17:46",
+              "name": "Karby, Südhang"
+            },
+            {
+              "time": "17:49",
+              "name": "Kopperby, Heidesiedlung"
+            },
+            {
+              "time": "17:50",
+              "name": "Kopperby, Uferweg"
             },
             {
               "time": "17:51",
-              "name": "Eckernförde, Rathaus"
+              "name": "Kopperby, Boysenkoppel"
             },
             {
-              "time": "17:57",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "J",
-              "hints": [
-                {
-                  "typ": "A",
-                  "linie": "700",
-                  "dest": "Rendsburg, Stadttheater/ZOB",
-                  "fp": 5
-                },
-                {
-                  "typ": "A",
-                  "linie": "737",
-                  "dest": "Neudorf, B76",
-                  "fp": 5
-                },
-                {
-                  "typ": "A",
-                  "linie": "746",
-                  "dest": "Surendorf, Ortsmitte",
-                  "fp": 5
-                }
-              ]
+              "time": "17:52",
+              "name": "Loitmark, Lüttfeld"
+            },
+            {
+              "time": "17:54",
+              "name": "Ellenberg, Jugendherberge"
+            },
+            {
+              "time": "17:56",
+              "name": "Kappeln, Hafen"
+            },
+            {
+              "time": "18:00",
+              "name": "Kappeln, ZOB"
             }
           ]
         },
         {
-          "id": "u6",
+          "id": "s5",
           "linienNr": "710",
-          "fahrtNr": "3710041",
-          "start": "Eckernförde, Bahnhof/ZOB",
-          "end": "Waabs, Mühlenstraße",
-          "startTime": "18:02",
-          "endTime": "18:24",
+          "fahrtNr": "3710042",
+          "start": "Kappeln, ZOB",
+          "end": "Eckernförde, Bahnhof/ZOB",
+          "startTime": "18:00",
+          "endTime": "19:00",
           "stops": [
             {
+              "time": "18:00",
+              "name": "Kappeln, ZOB"
+            },
+            {
               "time": "18:02",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "737",
-                  "dest": "Neudorf, B76",
-                  "fp": 5
-                },
-                {
-                  "typ": "Z",
-                  "linie": "721",
-                  "dest": "Missunde, Alter Schulweg",
-                  "fp": 5
-                }
-              ]
+              "name": "Kappeln, Hafen"
             },
             {
               "time": "18:03",
-              "name": "Eckernförde, Rathaus"
+              "name": "Ellenberg, Jugendherberge"
+            },
+            {
+              "time": "18:04",
+              "name": "Loitmark, Lüttfeld"
+            },
+            {
+              "time": "18:05",
+              "name": "Kopperby, Boysenkoppel"
             },
             {
               "time": "18:07",
-              "name": "Eckernförde, Gaehtjestraße"
+              "name": "Kopperby, Uferweg"
             },
             {
-              "time": "18:09",
-              "name": "Eckernförde, Vogelsang"
-            },
-            {
-              "time": "18:10",
-              "name": "Eckernförde, Feldweg"
+              "time": "18:08",
+              "name": "Kopperby, Heidesiedlung"
             },
             {
               "time": "18:10",
-              "name": "Eckernförde, Liliencronweg"
-            },
-            {
-              "time": "18:11",
-              "name": "Eckernförde, Cäcilienstraße"
-            },
-            {
-              "time": "18:12",
-              "name": "Eckernförde, Prinzenstraße"
+              "name": "Karby, Südhang"
             },
             {
               "time": "18:13",
-              "name": "Hemmelmark, Böhnrüher Weg"
+              "name": "Karby, Am Ring"
             },
             {
               "time": "18:14",
-              "name": "Hemmelmark, Gutsweg"
+              "name": "Dörphof, Karlberger Straße"
             },
             {
               "time": "18:16",
-              "name": "Hohenstein, Gut"
-            },
-            {
-              "time": "18:17",
-              "name": "Waabs, Gast"
+              "name": "Dörphof, Schuby"
             },
             {
               "time": "18:18",
-              "name": "Waabs, Abzweig nach Karlsminde"
+              "name": "Dörphof, Grüntal"
             },
             {
-              "time": "18:19",
-              "name": "Waabs, Gut Ludwigsburg"
-            },
-            {
-              "time": "18:21",
-              "name": "Waabs, Kummerteich"
-            },
-            {
-              "time": "18:22",
-              "name": "Waabs, Abzweig nach Langholz"
+              "time": "18:20",
+              "name": "Vogelsang-Grünholz, Kummersholz"
             },
             {
               "time": "18:24",
-              "name": "Waabs, Mühlenstraße"
-            }
-          ]
-        },
-        {
-          "id": "u7",
-          "linienNr": "710",
-          "fahrtNr": "3710228",
-          "start": "Waabs, Mühlenstraße",
-          "end": "Eckernförde, Bahnhof/ZOB",
-          "startTime": "18:29",
-          "endTime": "18:57",
-          "stops": [
-            {
-              "time": "18:29",
-              "name": "Waabs, Mühlenstraße"
+              "name": "Vogelsang-Grünholz, ZOB"
             },
             {
-              "time": "18:31",
-              "name": "Waabs, Abzweig nach Langholz"
-            },
-            {
-              "time": "18:32",
-              "name": "Waabs, Kummerteich"
-            },
-            {
-              "time": "18:34",
-              "name": "Waabs, Gut Ludwigsburg"
-            },
-            {
-              "time": "18:35",
+              "time": "18:38",
               "name": "Waabs, Abzweig nach Karlsminde"
             },
             {
-              "time": "18:36",
+              "time": "18:39",
               "name": "Waabs, Gast"
             },
             {
-              "time": "18:37",
+              "time": "18:40",
               "name": "Hohenstein, Gut"
             },
             {
-              "time": "18:39",
+              "time": "18:42",
               "name": "Hemmelmark, Gutsweg"
             },
             {
-              "time": "18:40",
+              "time": "18:43",
               "name": "Hemmelmark, Böhnrüher Weg"
             },
             {
-              "time": "18:42",
+              "time": "18:45",
               "name": "Eckernförde, Prinzenstraße"
             },
             {
-              "time": "18:43",
+              "time": "18:46",
               "name": "Eckernförde, Liliencronweg"
             },
             {
-              "time": "18:44",
+              "time": "18:47",
               "name": "Eckernförde, Feldweg"
             },
             {
-              "time": "18:47",
+              "time": "18:50",
               "name": "Eckernförde, Gaehtjestraße"
             },
             {
-              "time": "18:51",
+              "time": "18:54",
               "name": "Eckernförde, Rathaus"
             },
             {
-              "time": "18:57",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "J",
-              "hints": [
-                {
-                  "typ": "A",
-                  "linie": "700",
-                  "dest": "Rendsburg, Stadttheater/ZOB",
-                  "fp": 5
-                },
-                {
-                  "typ": "A",
-                  "linie": "725",
-                  "dest": "Kropp, Schule/ZOB",
-                  "fp": 5
-                },
-                {
-                  "typ": "A",
-                  "linie": "736",
-                  "dest": "Neudorf, B76",
-                  "fp": 5
-                }
-              ]
+              "time": "19:00",
+              "name": "Eckernförde, Bahnhof/ZOB"
             }
           ]
         },
         {
-          "id": "u8",
+          "id": "s6",
           "linienNr": "710",
           "fahrtNr": "3710045",
           "start": "Eckernförde, Bahnhof/ZOB",
@@ -5382,16 +4924,7 @@
           "stops": [
             {
               "time": "20:00",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "737",
-                  "dest": "Neudorf, B76",
-                  "fp": 5
-                }
-              ]
+              "name": "Eckernförde, Bahnhof/ZOB"
             },
             {
               "time": "20:01",
@@ -5443,8 +4976,7 @@
             },
             {
               "time": "20:33",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "B"
+              "name": "Vogelsang-Grünholz, ZOB"
             },
             {
               "time": "20:35",
@@ -5501,7 +5033,7 @@
           ]
         },
         {
-          "id": "u9",
+          "id": "s7",
           "linienNr": "710",
           "fahrtNr": "3710048",
           "start": "Kappeln, ZOB",
@@ -5511,15 +5043,7 @@
           "stops": [
             {
               "time": "21:00",
-              "name": "Kappeln, ZOB",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "600",
-                  "dest": "Schleswig, Bahnhof",
-                  "fp": 5
-                }
-              ]
+              "name": "Kappeln, ZOB"
             },
             {
               "time": "21:02",
@@ -5571,8 +5095,7 @@
             },
             {
               "time": "21:24",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "A"
+              "name": "Vogelsang-Grünholz, ZOB"
             },
             {
               "time": "21:38",
@@ -5616,21 +5139,12 @@
             },
             {
               "time": "22:00",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "J",
-              "hints": [
-                {
-                  "typ": "A",
-                  "linie": "700",
-                  "dest": "Rendsburg, Stadttheater/ZOB",
-                  "fp": 5
-                }
-              ]
+              "name": "Eckernförde, Bahnhof/ZOB"
             }
           ]
         },
         {
-          "id": "u10",
+          "id": "s8",
           "linienNr": "710",
           "fahrtNr": "3710049",
           "start": "Eckernförde, Bahnhof/ZOB",
@@ -5640,8 +5154,7 @@
           "stops": [
             {
               "time": "22:00",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A"
+              "name": "Eckernförde, Bahnhof/ZOB"
             },
             {
               "time": "22:01",
@@ -5693,8 +5206,7 @@
             },
             {
               "time": "22:33",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "B"
+              "name": "Vogelsang-Grünholz, ZOB"
             },
             {
               "time": "22:35",
@@ -5756,8 +5268,8 @@
       "id": "kurs611",
       "name": "Kurs 611",
       "typ": "sa",
-      "datum": "2026-07-06",
-      "schichtdauer": "08:35",
+      "datum": "2026-12-07",
+      "schichtdauer": "09:25",
       "gesamtkm": "228,849",
       "service_blocks": [
         {
@@ -6154,7 +5666,7 @@
           "start": "Kappeln, ZOB",
           "end": "Eckernförde, Bahnhof/ZOB",
           "startTime": "09:00",
-          "endTime": "10:30",
+          "endTime": "10:00",
           "stops": [
             {
               "time": "09:00",
@@ -6517,6 +6029,13 @@
               "letter": "J"
             }
           ]
+        }
+      ],
+      "service": [
+        {
+          "icon": "🧹",
+          "label": "Waschen-Tanken-Innenreinigung",
+          "time": "14:15"
         }
       ]
     },
