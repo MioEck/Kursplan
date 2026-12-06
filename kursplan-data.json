@@ -2442,6 +2442,38 @@
               "name": "Waabs, Abzweig nach Karlsminde"
             },
             {
+              "time": "08:17",
+              "name": "Waabs, Gut Ludwigsburg"
+            },
+            {
+              "time": "08:19",
+              "name": "Waabs, Kummerteich"
+            },
+            {
+              "time": "08:20",
+              "name": "Waabs, Abzweig nach Langholz"
+            },
+            {
+              "time": "08:22",
+              "name": "Waabs, Mühlenstraße"
+            },
+            {
+              "time": "08:25",
+              "name": "Waabs, Hökholz"
+            },
+            {
+              "time": "08:26",
+              "name": "Waabs, Großwaabs"
+            },
+            {
+              "time": "08:28",
+              "name": "Schwastrum"
+            },
+            {
+              "time": "08:29",
+              "name": "Vogelsang-Grünholz, Sankt-Johannes-Stift"
+            },
+            {
               "time": "08:33",
               "name": "Vogelsang-Grünholz, ZOB"
             },
@@ -2466,31 +2498,31 @@
               "name": "Karby, Am Ring"
             },
             {
-              "time": "08:46",
+              "time": "08:45",
               "name": "Karby, Südhang"
             },
             {
-              "time": "08:49",
+              "time": "08:47",
               "name": "Kopperby, Heidesiedlung"
             },
             {
-              "time": "08:50",
+              "time": "08:48",
               "name": "Kopperby, Uferweg"
             },
             {
-              "time": "08:51",
+              "time": "08:49",
               "name": "Kopperby, Boysenkoppel"
             },
             {
-              "time": "08:52",
+              "time": "08:50",
               "name": "Loitmark, Lüttfeld"
             },
             {
-              "time": "08:54",
+              "time": "08:52",
               "name": "Ellenberg, Jugendherberge"
             },
             {
-              "time": "08:56",
+              "time": "08:53",
               "name": "Kappeln, Hafen"
             },
             {
@@ -2563,6 +2595,38 @@
             {
               "time": "10:24",
               "name": "Vogelsang-Grünholz, ZOB"
+            },
+            {
+              "time": "10:26",
+              "name": "Vogelsang-Grünholz, Sankt-Johannes-Stift"
+            },
+            {
+              "time": "10:27",
+              "name": "Schwastrum"
+            },
+            {
+              "time": "10:29",
+              "name": "Waabs, Großwaabs"
+            },
+            {
+              "time": "10:30",
+              "name": "Waabs, Hökholz"
+            },
+            {
+              "time": "10:32",
+              "name": "Waabs, Mühlenstraße"
+            },
+            {
+              "time": "10:34",
+              "name": "Waabs, Abzweig nach Langholz"
+            },
+            {
+              "time": "10:35",
+              "name": "Waabs, Kummerteich"
+            },
+            {
+              "time": "10:37",
+              "name": "Waabs, Gut Ludwigsburg"
             },
             {
               "time": "10:38",
@@ -2826,6 +2890,30 @@
               "name": "Eckernförde, Schulzentrum Süd"
             },
             {
+              "time": "13:29",
+              "name": "Kosel, Koselfeld"
+            },
+            {
+              "time": "13:30",
+              "name": "Kosel, Koselfeld"
+            },
+            {
+              "time": "13:32",
+              "name": "Kosel, Feuerwehr"
+            },
+            {
+              "time": "13:32",
+              "name": "Kosel, Alte Landstraße"
+            },
+            {
+              "time": "13:34",
+              "name": "Kosel, Ornumholz"
+            },
+            {
+              "time": "13:36",
+              "name": "Bohnert, Dorfstraße"
+            },
+            {
               "time": "13:40",
               "name": "Bohnert, Ortsmitte"
             }
@@ -2834,7 +2922,7 @@
         {
           "id": "q7",
           "linienNr": "715",
-          "fahrtNr": "3711020",
+          "fahrtNr": "3715009",
           "start": "Bohnert, Ortsmitte",
           "end": "Eckernförde, Schulzentrum Süd",
           "startTime": "13:42",
@@ -2843,6 +2931,50 @@
             {
               "time": "13:42",
               "name": "Bohnert, Ortsmitte"
+            },
+            {
+              "time": "13:43",
+              "name": "Bohnert, Dorfstraße"
+            },
+            {
+              "time": "13:44",
+              "name": "Kosel, Ornumholz"
+            },
+            {
+              "time": "13:48",
+              "name": "Kosel, Feuerwehr"
+            },
+            {
+              "time": "13:50",
+              "name": "Kosel, Koselfeld"
+            },
+            {
+              "time": "13:51",
+              "name": "Kosel, Koselfeld"
+            },
+            {
+              "time": "13:54",
+              "name": "Kochendorf, An der Eiche"
+            },
+            {
+              "time": "13:56",
+              "name": "Kochendorf, Siedlung"
+            },
+            {
+              "time": "13:58",
+              "name": "Kochendorf, Frohsein"
+            },
+            {
+              "time": "13:59",
+              "name": "Windeby, Kapelle Westerthal"
+            },
+            {
+              "time": "14:00",
+              "name": "Windeby, Siedlung"
+            },
+            {
+              "time": "14:04",
+              "name": "Eckernförde, Sprottenschule"
             },
             {
               "time": "14:09",
@@ -2869,13 +3001,11 @@
             },
             {
               "time": "15:10",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "G"
+              "name": "Eckernförde, Bahnhof/ZOB"
             },
             {
               "time": "15:20",
-              "name": "Eckernförde, Schulzentrum Süd",
-              "letter": "F"
+              "name": "Eckernförde, Schulzentrum Süd"
             },
             {
               "time": "15:25",
@@ -2899,8 +3029,7 @@
             },
             {
               "time": "15:39",
-              "name": "Kosel, Koselfeld",
-              "letter": "A"
+              "name": "Kosel, Koselfeld"
             },
             {
               "time": "15:41",
