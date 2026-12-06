@@ -6043,8 +6043,8 @@
       "id": "kurs612",
       "name": "Kurs 612",
       "typ": "sa",
-      "datum": "2026-07-06",
-      "schichtdauer": "11:20",
+      "datum": "2026-12-07",
+      "schichtdauer": "11:45",
       "gesamtkm": "261,930",
       "lines": [
         {
@@ -6772,16 +6772,7 @@
           "stops": [
             {
               "time": "16:00",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "737",
-                  "dest": "Neudorf, B76",
-                  "fp": 5
-                }
-              ]
+              "name": "Eckernförde, Bahnhof/ZOB"
             },
             {
               "time": "16:01",
@@ -6832,9 +6823,40 @@
               "name": "Waabs, Abzweig nach Karlsminde"
             },
             {
+              "time": "16:17",
+              "name": "Waabs, Gut Ludwigsburg"
+            },
+            {
+              "time": "16:19",
+              "name": "Waabs, Kummerteich"
+            },
+            {
+              "time": "16:20",
+              "name": "Waabs, Abzweig nach Langholz"
+            },
+            {
+              "time": "16:22",
+              "name": "Waabs, Mühlenstraße"
+            },
+            {
+              "time": "16:25",
+              "name": "Waabs, Hökholz"
+            },
+            {
+              "time": "16:26",
+              "name": "Waabs, Großwaabs"
+            },
+            {
+              "time": "16:28",
+              "name": "Schwastrum"
+            },
+            {
+              "time": "16:29",
+              "name": "Vogelsang-Grünholz, Sankt-Johannes-Stift"
+            },
+            {
               "time": "16:33",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "B"
+              "name": "Vogelsang-Grünholz, ZOB"
             },
             {
               "time": "16:35",
@@ -6857,31 +6879,31 @@
               "name": "Karby, Am Ring"
             },
             {
-              "time": "16:46",
+              "time": "16:45",
               "name": "Karby, Südhang"
             },
             {
-              "time": "16:49",
+              "time": "16:47",
               "name": "Kopperby, Heidesiedlung"
             },
             {
-              "time": "16:50",
+              "time": "16:48",
               "name": "Kopperby, Uferweg"
             },
             {
-              "time": "16:51",
+              "time": "16:49",
               "name": "Kopperby, Boysenkoppel"
             },
             {
-              "time": "16:52",
+              "time": "16:50",
               "name": "Loitmark, Lüttfeld"
             },
             {
-              "time": "16:54",
+              "time": "16:52",
               "name": "Ellenberg, Jugendherberge"
             },
             {
-              "time": "16:56",
+              "time": "16:53",
               "name": "Kappeln, Hafen"
             },
             {
@@ -6901,15 +6923,7 @@
           "stops": [
             {
               "time": "17:00",
-              "name": "Kappeln, ZOB",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "600",
-                  "dest": "Schleswig, Bahnhof",
-                  "fp": 5
-                }
-              ]
+              "name": "Kappeln, ZOB"
             },
             {
               "time": "17:02",
@@ -6961,8 +6975,39 @@
             },
             {
               "time": "17:24",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "A"
+              "name": "Vogelsang-Grünholz, ZOB"
+            },
+            {
+              "time": "17:26",
+              "name": "Vogelsang-Grünholz, Sankt-Johannes-Stift"
+            },
+            {
+              "time": "17:27",
+              "name": "Schwastrum"
+            },
+            {
+              "time": "17:29",
+              "name": "Waabs, Großwaabs"
+            },
+            {
+              "time": "17:30",
+              "name": "Waabs, Hökholz"
+            },
+            {
+              "time": "17:32",
+              "name": "Waabs, Mühlenstraße"
+            },
+            {
+              "time": "17:34",
+              "name": "Waabs, Abzweig nach Langholz"
+            },
+            {
+              "time": "17:35",
+              "name": "Waabs, Kummerteich"
+            },
+            {
+              "time": "17:37",
+              "name": "Waabs, Gut Ludwigsburg"
             },
             {
               "time": "17:38",
@@ -7006,8 +7051,7 @@
             },
             {
               "time": "18:00",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "J"
+              "name": "Eckernförde, Bahnhof/ZOB"
             }
           ]
         }
@@ -7017,8 +7061,8 @@
       "id": "kurs613",
       "name": "Kurs 613",
       "typ": "sa",
-      "datum": "2026-07-06",
-      "schichtdauer": "07:20",
+      "datum": "2026-12-07",
+      "schichtdauer": "07:45",
       "gesamtkm": "194,427",
       "lines": [
         {
@@ -7476,8 +7520,7 @@
           "stops": [
             {
               "time": "20:00",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A"
+              "name": "Eckernförde, Bahnhof/ZOB"
             },
             {
               "time": "20:01",
@@ -7528,9 +7571,40 @@
               "name": "Waabs, Abzweig nach Karlsminde"
             },
             {
+              "time": "20:17",
+              "name": "Waabs, Gut Ludwigsburg"
+            },
+            {
+              "time": "20:19",
+              "name": "Waabs, Kummerteich"
+            },
+            {
+              "time": "20:20",
+              "name": "Waabs, Abzweig nach Langholz"
+            },
+            {
+              "time": "20:22",
+              "name": "Waabs, Mühlenstraße"
+            },
+            {
+              "time": "20:25",
+              "name": "Waabs, Hökholz"
+            },
+            {
+              "time": "20:26",
+              "name": "Waabs, Großwaabs"
+            },
+            {
+              "time": "20:28",
+              "name": "Schwastrum"
+            },
+            {
+              "time": "20:29",
+              "name": "Vogelsang-Grünholz, Sankt-Johannes-Stift"
+            },
+            {
               "time": "20:33",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "B"
+              "name": "Vogelsang-Grünholz, ZOB"
             },
             {
               "time": "20:35",
@@ -7553,31 +7627,31 @@
               "name": "Karby, Am Ring"
             },
             {
-              "time": "20:46",
+              "time": "20:45",
               "name": "Karby, Südhang"
             },
             {
-              "time": "20:49",
+              "time": "20:47",
               "name": "Kopperby, Heidesiedlung"
             },
             {
-              "time": "20:50",
+              "time": "20:48",
               "name": "Kopperby, Uferweg"
             },
             {
-              "time": "20:51",
+              "time": "20:49",
               "name": "Kopperby, Boysenkoppel"
             },
             {
-              "time": "20:52",
+              "time": "20:50",
               "name": "Loitmark, Lüttfeld"
             },
             {
-              "time": "20:54",
+              "time": "20:52",
               "name": "Ellenberg, Jugendherberge"
             },
             {
-              "time": "20:56",
+              "time": "20:53",
               "name": "Kappeln, Hafen"
             },
             {
@@ -7597,15 +7671,7 @@
           "stops": [
             {
               "time": "21:00",
-              "name": "Kappeln, ZOB",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "600",
-                  "dest": "Schleswig, Bahnhof",
-                  "fp": 5
-                }
-              ]
+              "name": "Kappeln, ZOB"
             },
             {
               "time": "21:02",
@@ -7657,8 +7723,39 @@
             },
             {
               "time": "21:24",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "A"
+              "name": "Vogelsang-Grünholz, ZOB"
+            },
+            {
+              "time": "21:26",
+              "name": "Vogelsang-Grünholz, Sankt-Johannes-Stift"
+            },
+            {
+              "time": "21:27",
+              "name": "Schwastrum"
+            },
+            {
+              "time": "21:29",
+              "name": "Waabs, Großwaabs"
+            },
+            {
+              "time": "21:30",
+              "name": "Waabs, Hökholz"
+            },
+            {
+              "time": "21:32",
+              "name": "Waabs, Mühlenstraße"
+            },
+            {
+              "time": "21:34",
+              "name": "Waabs, Abzweig nach Langholz"
+            },
+            {
+              "time": "21:35",
+              "name": "Waabs, Kummerteich"
+            },
+            {
+              "time": "21:37",
+              "name": "Waabs, Gut Ludwigsburg"
             },
             {
               "time": "21:38",
@@ -7702,8 +7799,7 @@
             },
             {
               "time": "22:00",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "J"
+              "name": "Eckernförde, Bahnhof/ZOB"
             }
           ]
         }
@@ -7713,8 +7809,8 @@
       "id": "kurs811",
       "name": "Kurs 811",
       "typ": "so",
-      "datum": "2026-07-06",
-      "schichtdauer": "12:16",
+      "datum": "2026-12-07",
+      "schichtdauer": "12:36",
       "gesamtkm": "314,374",
       "lines": [
         {
@@ -7933,8 +8029,7 @@
           "stops": [
             {
               "time": "10:00",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A"
+              "name": "Eckernförde, Bahnhof/ZOB"
             },
             {
               "time": "10:01",
@@ -7985,9 +8080,40 @@
               "name": "Waabs, Abzweig nach Karlsminde"
             },
             {
+              "time": "10:17",
+              "name": "Waabs, Gut Ludwigsburg"
+            },
+            {
+              "time": "10:19",
+              "name": "Waabs, Kummerteich"
+            },
+            {
+              "time": "10:20",
+              "name": "Waabs, Abzweig nach Langholz"
+            },
+            {
+              "time": "10:22",
+              "name": "Waabs, Mühlenstraße"
+            },
+            {
+              "time": "10:25",
+              "name": "Waabs, Hökholz"
+            },
+            {
+              "time": "10:26",
+              "name": "Waabs, Großwaabs"
+            },
+            {
+              "time": "10:28",
+              "name": "Schwastrum"
+            },
+            {
+              "time": "10:29",
+              "name": "Vogelsang-Grünholz, Sankt-Johannes-Stift"
+            },
+            {
               "time": "10:33",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "B"
+              "name": "Vogelsang-Grünholz, ZOB"
             },
             {
               "time": "10:35",
@@ -8010,31 +8136,31 @@
               "name": "Karby, Am Ring"
             },
             {
-              "time": "10:46",
+              "time": "10:45",
               "name": "Karby, Südhang"
             },
             {
-              "time": "10:49",
+              "time": "10:47",
               "name": "Kopperby, Heidesiedlung"
             },
             {
-              "time": "10:50",
+              "time": "10:48",
               "name": "Kopperby, Uferweg"
             },
             {
-              "time": "10:51",
+              "time": "10:49",
               "name": "Kopperby, Boysenkoppel"
             },
             {
-              "time": "10:52",
+              "time": "10:50",
               "name": "Loitmark, Lüttfeld"
             },
             {
-              "time": "10:54",
+              "time": "10:52",
               "name": "Ellenberg, Jugendherberge"
             },
             {
-              "time": "10:56",
+              "time": "10:53",
               "name": "Kappeln, Hafen"
             },
             {
@@ -8055,15 +8181,7 @@
           "stops": [
             {
               "time": "11:00",
-              "name": "Kappeln, ZOB",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "600",
-                  "dest": "Schleswig, Bahnhof",
-                  "fp": 5
-                }
-              ]
+              "name": "Kappeln, ZOB"
             },
             {
               "time": "11:02",
@@ -8115,8 +8233,39 @@
             },
             {
               "time": "11:24",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "A"
+              "name": "Vogelsang-Grünholz, ZOB"
+            },
+            {
+              "time": "11:26",
+              "name": "Vogelsang-Grünholz, Sankt-Johannes-Stift"
+            },
+            {
+              "time": "11:27",
+              "name": "Schwastrum"
+            },
+            {
+              "time": "11:29",
+              "name": "Waabs, Großwaabs"
+            },
+            {
+              "time": "11:30",
+              "name": "Waabs, Hökholz"
+            },
+            {
+              "time": "11:32",
+              "name": "Waabs, Mühlenstraße"
+            },
+            {
+              "time": "11:34",
+              "name": "Waabs, Abzweig nach Langholz"
+            },
+            {
+              "time": "11:35",
+              "name": "Waabs, Kummerteich"
+            },
+            {
+              "time": "11:37",
+              "name": "Waabs, Gut Ludwigsburg"
             },
             {
               "time": "11:38",
@@ -8160,8 +8309,7 @@
             },
             {
               "time": "12:00",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "J"
+              "name": "Eckernförde, Bahnhof/ZOB"
             }
           ]
         },
@@ -8177,8 +8325,7 @@
           "stops": [
             {
               "time": "14:00",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A"
+              "name": "Eckernförde, Bahnhof/ZOB"
             },
             {
               "time": "14:01",
@@ -8229,9 +8376,40 @@
               "name": "Waabs, Abzweig nach Karlsminde"
             },
             {
+              "time": "14:17",
+              "name": "Waabs, Gut Ludwigsburg"
+            },
+            {
+              "time": "14:19",
+              "name": "Waabs, Kummerteich"
+            },
+            {
+              "time": "14:20",
+              "name": "Waabs, Abzweig nach Langholz"
+            },
+            {
+              "time": "14:22",
+              "name": "Waabs, Mühlenstraße"
+            },
+            {
+              "time": "14:25",
+              "name": "Waabs, Hökholz"
+            },
+            {
+              "time": "14:26",
+              "name": "Waabs, Großwaabs"
+            },
+            {
+              "time": "14:28",
+              "name": "Schwastrum"
+            },
+            {
+              "time": "14:29",
+              "name": "Vogelsang-Grünholz, Sankt-Johannes-Stift"
+            },
+            {
               "time": "14:33",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "B"
+              "name": "Vogelsang-Grünholz, ZOB"
             },
             {
               "time": "14:35",
@@ -8254,31 +8432,31 @@
               "name": "Karby, Am Ring"
             },
             {
-              "time": "14:46",
+              "time": "14:45",
               "name": "Karby, Südhang"
             },
             {
-              "time": "14:49",
+              "time": "14:47",
               "name": "Kopperby, Heidesiedlung"
             },
             {
-              "time": "14:50",
+              "time": "14:48",
               "name": "Kopperby, Uferweg"
             },
             {
-              "time": "14:51",
+              "time": "14:49",
               "name": "Kopperby, Boysenkoppel"
             },
             {
-              "time": "14:52",
+              "time": "14:50",
               "name": "Loitmark, Lüttfeld"
             },
             {
-              "time": "14:54",
+              "time": "14:52",
               "name": "Ellenberg, Jugendherberge"
             },
             {
-              "time": "14:56",
+              "time": "14:53",
               "name": "Kappeln, Hafen"
             },
             {
@@ -8299,15 +8477,7 @@
           "stops": [
             {
               "time": "15:00",
-              "name": "Kappeln, ZOB",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "600",
-                  "dest": "Schleswig, Bahnhof",
-                  "fp": 5
-                }
-              ]
+              "name": "Kappeln, ZOB"
             },
             {
               "time": "15:02",
@@ -8359,8 +8529,39 @@
             },
             {
               "time": "15:24",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "A"
+              "name": "Vogelsang-Grünholz, ZOB"
+            },
+            {
+              "time": "15:26",
+              "name": "Vogelsang-Grünholz, Sankt-Johannes-Stift"
+            },
+            {
+              "time": "15:27",
+              "name": "Schwastrum"
+            },
+            {
+              "time": "15:29",
+              "name": "Waabs, Großwaabs"
+            },
+            {
+              "time": "15:30",
+              "name": "Waabs, Hökholz"
+            },
+            {
+              "time": "15:32",
+              "name": "Waabs, Mühlenstraße"
+            },
+            {
+              "time": "15:34",
+              "name": "Waabs, Abzweig nach Langholz"
+            },
+            {
+              "time": "15:35",
+              "name": "Waabs, Kummerteich"
+            },
+            {
+              "time": "15:37",
+              "name": "Waabs, Gut Ludwigsburg"
             },
             {
               "time": "15:38",
@@ -8404,8 +8605,7 @@
             },
             {
               "time": "16:00",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "J"
+              "name": "Eckernförde, Bahnhof/ZOB"
             }
           ]
         },
@@ -8511,8 +8711,7 @@
           "stops": [
             {
               "time": "18:00",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "A"
+              "name": "Eckernförde, Bahnhof/ZOB"
             },
             {
               "time": "18:01",
@@ -8563,9 +8762,40 @@
               "name": "Waabs, Abzweig nach Karlsminde"
             },
             {
+              "time": "18:17",
+              "name": "Waabs, Gut Ludwigsburg"
+            },
+            {
+              "time": "18:19",
+              "name": "Waabs, Kummerteich"
+            },
+            {
+              "time": "18:20",
+              "name": "Waabs, Abzweig nach Langholz"
+            },
+            {
+              "time": "18:22",
+              "name": "Waabs, Mühlenstraße"
+            },
+            {
+              "time": "18:25",
+              "name": "Waabs, Hökholz"
+            },
+            {
+              "time": "18:26",
+              "name": "Waabs, Großwaabs"
+            },
+            {
+              "time": "18:28",
+              "name": "Schwastrum"
+            },
+            {
+              "time": "18:29",
+              "name": "Vogelsang-Grünholz, Sankt-Johannes-Stift"
+            },
+            {
               "time": "18:33",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "B"
+              "name": "Vogelsang-Grünholz, ZOB"
             },
             {
               "time": "18:35",
@@ -8588,31 +8818,31 @@
               "name": "Karby, Am Ring"
             },
             {
-              "time": "18:46",
+              "time": "18:45",
               "name": "Karby, Südhang"
             },
             {
-              "time": "18:49",
+              "time": "18:47",
               "name": "Kopperby, Heidesiedlung"
             },
             {
-              "time": "18:50",
+              "time": "18:48",
               "name": "Kopperby, Uferweg"
             },
             {
-              "time": "18:51",
+              "time": "18:49",
               "name": "Kopperby, Boysenkoppel"
             },
             {
-              "time": "18:52",
+              "time": "18:50",
               "name": "Loitmark, Lüttfeld"
             },
             {
-              "time": "18:54",
+              "time": "18:52",
               "name": "Ellenberg, Jugendherberge"
             },
             {
-              "time": "18:56",
+              "time": "18:53",
               "name": "Kappeln, Hafen"
             },
             {
@@ -8633,15 +8863,7 @@
           "stops": [
             {
               "time": "19:00",
-              "name": "Kappeln, ZOB",
-              "hints": [
-                {
-                  "typ": "Z",
-                  "linie": "600",
-                  "dest": "Schleswig, Bahnhof",
-                  "fp": 5
-                }
-              ]
+              "name": "Kappeln, ZOB"
             },
             {
               "time": "19:02",
@@ -8693,8 +8915,39 @@
             },
             {
               "time": "19:24",
-              "name": "Vogelsang-Grünholz, ZOB",
-              "letter": "A"
+              "name": "Vogelsang-Grünholz, ZOB"
+            },
+            {
+              "time": "19:26",
+              "name": "Vogelsang-Grünholz, Sankt-Johannes-Stift"
+            },
+            {
+              "time": "19:27",
+              "name": "Schwastrum"
+            },
+            {
+              "time": "19:29",
+              "name": "Waabs, Großwaabs"
+            },
+            {
+              "time": "19:30",
+              "name": "Waabs, Hökholz"
+            },
+            {
+              "time": "19:32",
+              "name": "Waabs, Mühlenstraße"
+            },
+            {
+              "time": "19:34",
+              "name": "Waabs, Abzweig nach Langholz"
+            },
+            {
+              "time": "19:35",
+              "name": "Waabs, Kummerteich"
+            },
+            {
+              "time": "19:37",
+              "name": "Waabs, Gut Ludwigsburg"
             },
             {
               "time": "19:38",
@@ -8738,8 +8991,7 @@
             },
             {
               "time": "20:00",
-              "name": "Eckernförde, Bahnhof/ZOB",
-              "letter": "J"
+              "name": "Eckernförde, Bahnhof/ZOB"
             }
           ]
         }
