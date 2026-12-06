@@ -1091,7 +1091,7 @@ main{padding:4px 16px 100px;}
 <header>
   <div id="hNoKurs">
     <span class="hnk-title">KURSPLAN</span>
-    <span class="hv">v124r</span><span id="dataVerSpan" class="data-ver"></span><span id="dataStatusDot" class="data-dot" title="Fahrplandaten werden geladen…"></span>
+    <span class="hv">v125r</span><span id="dataVerSpan" class="data-ver"></span><span id="dataStatusDot" class="data-dot" title="Fahrplandaten werden geladen…"></span>
   </div>
   <div id="hKurs" onclick="showSelectScreen()">
     <div class="hk-hint"><span class="hk-arr">←</span> ZUR KURSAUSWAHL</div>
@@ -1142,7 +1142,7 @@ main{padding:4px 16px 100px;}
       <span class="h-lock-btn" id="lockBtn" title="Admin">🔒</span>
       <div class="h-sc-lbl">FAHRER</div>
       <div class="h-sc-val"><span id="userNameDisplay"></span></div>
-      <div class="h-sc-sub"><span class="hv">v124r</span> · <span id="hd"></span></div>
+      <div class="h-sc-sub"><span class="hv">v125r</span> · <span id="hd"></span></div>
     </div>
     <button id="gpsBtn" onclick="toggleGps()" class="h-sc">
       <div class="h-sc-lbl">GPS</div>
@@ -1333,6 +1333,7 @@ function persist() {
 // GPS
 
 var CHANGELOG = [
+  {v:'v125r', date:'07.12.2026', desc:'Winterfahrplan 07.12.2026: Kurse 213, 215, 216, 217 und 611 aktualisiert. Waabs-Umläufe auf Kappeln-Route umgestellt, neue Fahrtennummern, Tanken/Reinigung in Kurs 611.'},
   {v:'v124r', date:'03.11.2026', desc:'Schicht-Fortschrittsbalken im Kurs-Header: Verlauf rot→grün mit fahrendem 🚌 Richtung Feierabend.'},
   {v:'v123r', date:'03.11.2026', desc:'Stundenerfassung-Knopf in Knopfleiste; Kopplung-Bereich aus Fahrerverwaltung entfernt.'},
   {v:'v122r', date:'02.11.2026', desc:'SW-Update-Banner: theme-adaptiv — blaues Theme → blauer Strich, rotes Theme → roter Strich.'},
