@@ -3612,7 +3612,7 @@ async function syncToSupabase(silent) {
   var ntz = {};
   try { coords = JSON.parse(localStorage.getItem('kp_coords')||'{}'); } catch(e) {}
   try { ntz = JSON.parse(localStorage.getItem('kp_notizen')||'{}'); } catch(e) {}
-  var res = await sb.from('schedule').upsert({ id: 1, version: VER, kurse: D.kurse, notizen: ntz, coords: coords, updated_at: new Date().toISOString() });
+  var res = await sb.from('schedule').upsert({ id: 1, version: VER, kurse: SEED.kurse, notizen: ntz, coords: coords, updated_at: new Date().toISOString() });
   if (!silent && btn) btn.disabled = false;
   if (res.error) {
     setSyncStatus('❌ ' + res.error.message, 'err');
