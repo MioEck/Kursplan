@@ -1279,6 +1279,10 @@ function loadAppData() {
           if (typeof renderLines === 'function') renderLines();
         }
         _setDataDot('ok', 'Neue Daten geladen: ' + bundle.dataVersion + ' · ' + hm + ' Uhr');
+        // Admin auto-push: new JSON → push to Supabase so all users see it
+        if (typeof syncToSupabase === 'function' && currentUser && currentUser.is_admin) {
+          setTimeout(function(){ syncToSupabase(true); }, 3000);
+        }
       } else {
         _setDataDot('', 'Stand: ' + bundle.dataVersion + ' · geprüft ' + hm + ' Uhr');
       }
@@ -3637,10 +3641,18 @@ async function loadFromSupabase(silent) {
     data.version = VER;
   }
   if (data.kurse && data.kurse.length > 0) {
-    D.kurse = data.kurse;
-    var _sbFix = false;
-    D.kurse.forEach(function(k){ (k.lines||[]).forEach(function(l){ (l.stops||[]).forEach(function(s){ if(s.name==='Hohenlieth, Eichenbaum'){s.name='Holtsee, Strijord';_sbFix=true;} }); }); });
-    if (_sbFix) sb.from('schedule').upsert({id:1,version:VER,kurse:D.kurse});
+    var _seedVer = localStorage.getItem(DATA_VER_KEY) || '';
+    var _supaDate = (data.updated_at || '').substring(0, 10);
+    if (_seedVer && _supaDate && _seedVer > _supaDate) {
+      // JSON is newer than last Supabase sync → use SEED, push to Supabase if admin
+      D.kurse = SEED.kurse;
+      if (currentUser && currentUser.is_admin) setTimeout(function(){ syncToSupabase(true); }, 1000);
+    } else {
+      D.kurse = data.kurse;
+      var _sbFix = false;
+      D.kurse.forEach(function(k){ (k.lines||[]).forEach(function(l){ (l.stops||[]).forEach(function(s){ if(s.name==='Hohenlieth, Eichenbaum'){s.name='Holtsee, Strijord';_sbFix=true;} }); }); });
+      if (_sbFix) sb.from('schedule').upsert({id:1,version:VER,kurse:D.kurse});
+    }
     localStorage.setItem('kp_data', JSON.stringify(D));
   }
   if (data.notizen) { localStorage.setItem('kp_notizen', JSON.stringify(data.notizen)); notizen = data.notizen; }
