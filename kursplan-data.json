@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2026-12-07",
+  "dataVersion": "2026-12-09",
   "kurse": [
     {
       "id": "kurs211",
@@ -2309,7 +2309,7 @@
       "name": "Kurs 215",
       "typ": "schule",
       "datum": "2026-12-07",
-      "schichtdauer": "11:28",
+      "schichtdauer": "11:08",
       "lines": [
         {
           "id": "q1",
