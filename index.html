@@ -3641,13 +3641,16 @@ async function loadFromSupabase(silent) {
     data.version = VER;
   }
   if (data.kurse && data.kurse.length > 0) {
-    var _seedVer = localStorage.getItem(DATA_VER_KEY) || '';
-    var _supaDate = (data.updated_at || '').substring(0, 10);
-    if (_seedVer && _supaDate && _seedVer > _supaDate) {
-      // JSON is newer than last Supabase sync → use SEED, push to Supabase if admin
+    if (SEED.kurse && SEED.kurse.length > 0) {
+      // Always use SEED (kursplan-data.json) as authoritative source for schedule data.
+      // Supabase kurse can be stale; notizen/coords are still read from Supabase below.
       D.kurse = SEED.kurse;
-      if (currentUser && currentUser.is_admin) setTimeout(function(){ syncToSupabase(true); }, 1000);
+      if (currentUser && currentUser.is_admin && !window._supaKursePushed) {
+        window._supaKursePushed = true;
+        setTimeout(function(){ syncToSupabase(true); }, 2000);
+      }
     } else {
+      // SEED not yet loaded (JSON fetch still in flight) — fall back to Supabase
       D.kurse = data.kurse;
       var _sbFix = false;
       D.kurse.forEach(function(k){ (k.lines||[]).forEach(function(l){ (l.stops||[]).forEach(function(s){ if(s.name==='Hohenlieth, Eichenbaum'){s.name='Holtsee, Strijord';_sbFix=true;} }); }); });
