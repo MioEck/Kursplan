@@ -4294,7 +4294,8 @@ function _showSwUpdatedToast() {
 
 if ('serviceWorker' in navigator) {
   navigator.serviceWorker.addEventListener('controllerchange', function() {
-    if (_swUpdating) {
+    if (!sessionStorage.getItem('swReloading')) {
+      sessionStorage.setItem('swReloading','1');
       sessionStorage.setItem('swJustUpdated','1');
       window.location.reload();
     }
@@ -4326,6 +4327,7 @@ if ('serviceWorker' in navigator) {
 
   if (sessionStorage.getItem('swJustUpdated')) {
     sessionStorage.removeItem('swJustUpdated');
+    sessionStorage.removeItem('swReloading');
     window.addEventListener('DOMContentLoaded', _showSwUpdatedToast);
   }
 }
