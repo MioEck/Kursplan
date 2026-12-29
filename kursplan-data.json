@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2027-01-01r1",
+  "dataVersion": "2027-01-01r2",
   "kurse": [
     {
       "id": "kurs211",
@@ -1499,10 +1499,10 @@
       "gesamtkm": "199,895",
       "service_blocks": [
         {
-          "after": "3721023",
+          "after": "3712006",
           "icon": "🛢️",
           "label": "Tanken",
-          "time": "14:42–15:05"
+          "time": "08:17–08:35"
         }
       ],
       "lines": [
