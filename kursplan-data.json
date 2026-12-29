@@ -1,11 +1,11 @@
 {
-  "dataVersion": "2026-12-09",
+  "dataVersion": "2027-01-01",
   "kurse": [
     {
       "id": "kurs211",
       "name": "Kurs 211",
       "typ": "schule",
-      "datum": "2026-08-17",
+      "datum": "2027-01-01",
       "schichtdauer": "03:31",
       "gesamtkm": "118,509",
       "service_blocks": [
@@ -519,7 +519,7 @@
       "id": "kurs212",
       "name": "Kurs 212",
       "typ": "schule",
-      "datum": "2026-08-17",
+      "datum": "2027-01-01",
       "schichtdauer": "02:50",
       "gesamtkm": "97,510",
       "service_blocks": [
@@ -941,8 +941,8 @@
       "id": "kurs213",
       "name": "Kurs 213",
       "typ": "schule",
-      "datum": "2026-12-07",
-      "schichtdauer": "09:31",
+      "datum": "2027-01-01",
+      "schichtdauer": "09:04",
       "gesamtkm": "168,269",
       "lines": [
         {
@@ -1494,7 +1494,7 @@
       "id": "kurs214",
       "name": "Kurs 214",
       "typ": "schule",
-      "datum": "2026-08-17",
+      "datum": "2027-01-01",
       "schichtdauer": "10:27",
       "gesamtkm": "199,895",
       "service_blocks": [
@@ -2308,7 +2308,7 @@
       "id": "kurs215",
       "name": "Kurs 215",
       "typ": "schule",
-      "datum": "2026-12-07",
+      "datum": "2027-01-01",
       "schichtdauer": "11:08",
       "lines": [
         {
@@ -3265,8 +3265,8 @@
       "id": "kurs216",
       "name": "Kurs 216",
       "typ": "schule",
-      "datum": "2026-12-07",
-      "schichtdauer": "11:22",
+      "datum": "2027-01-01",
+      "schichtdauer": "11:02",
       "gesamtkm": "285,104",
       "lines": [
         {
@@ -4515,8 +4515,8 @@
       "id": "kurs217",
       "name": "Kurs 217",
       "typ": "schule",
-      "datum": "2026-12-07",
-      "schichtdauer": "10:57",
+      "datum": "2027-01-01",
+      "schichtdauer": "10:37",
       "gesamtkm": "281,158",
       "lines": [
         {
