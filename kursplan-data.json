@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2027-01-01r2",
+  "dataVersion": "2027-01-01r3",
   "kurse": [
     {
       "id": "kurs211",
@@ -1503,6 +1503,12 @@
           "icon": "🛢️",
           "label": "Tanken",
           "time": "08:17–08:35"
+        },
+        {
+          "after": "3714007",
+          "icon": "🧹",
+          "label": "Waschen & Innenreinigung",
+          "time": "16:03–16:23"
         }
       ],
       "lines": [
