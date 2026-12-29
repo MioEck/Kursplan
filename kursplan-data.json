@@ -1,5 +1,5 @@
 {
-  "dataVersion": "2027-01-01r3",
+  "dataVersion": "2027-01-01r4",
   "kurse": [
     {
       "id": "kurs211",
@@ -4098,7 +4098,10 @@
             },
             {
               "time": "19:41",
-              "name": "Owschlag, ZOB/Bahnhof"
+              "name": "Owschlag, ZOB/Bahnhof",
+              "wait": 6,
+              "arr": "19:41",
+              "dep": "19:47"
             },
             {
               "time": "19:48",
